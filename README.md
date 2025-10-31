@@ -1,12 +1,14 @@
-# 📚 Kafka Book Consumer
+# 📚 Kafka BookStore Consumer
 
-![Java](https://img.shields.io/badge/Java-17-orange?logo=openjdk)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen?logo=springboot)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-Producer%2FConsumer-black?logo=apachekafka)
-![License](https://img.shields.io/badge/license-MIT-blue)
+![Java](https://img.shields.io/badge/Java-17-007396?style=flat-square&logo=java)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.7-6DB33F?style=flat-square&logo=spring)
+![Spring Kafka](https://img.shields.io/badge/Spring%20Kafka-3.6+-6DB33F?style=flat-square&logo=apachekafka)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-3.5.7-6DB33F?style=flat-square&logo=spring)
+![H2 Database](https://img.shields.io/badge/H2-Database-17A2B8?style=flat-square&logo=h2database)
+![Lombok](https://img.shields.io/badge/Lombok-1.18.26-FC2F2F?style=flat-square&logo=lombok)
 
 Projeto em **Java Spring Boot** com foco em **Kafka Consumer** e **persistência de eventos** no banco **H2**.  
-Este serviço complementa o [Kafka Book Producer](https://github.com/raimundofullstack/bookstore-events-producer), consumindo os eventos de livros e armazenando-os via **Spring Data JPA**.
+Este serviço complementa o [Kafka BookStore Producer](https://github.com/raimundofullstack/bookstore-events-producer), consumindo os eventos de livros e armazenando-os via **Spring Data JPA**.
 
 ---
 
